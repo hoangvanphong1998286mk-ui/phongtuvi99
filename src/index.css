@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom festive styling */
+.vietnamese-gradient {
+  background: linear-gradient(135deg, #7c1a1a 0%, #3e0b0b 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #ffe59c 0%, #f1c232 50%, #bf9000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: #bf9000;
+}
+
+.festive-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(191, 144, 0, 0.2);
+  box-shadow: 0 10px 30px -15px rgba(124, 26, 26, 0.15);
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
